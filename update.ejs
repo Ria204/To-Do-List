@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Task</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <%- include('navbar') %>
+    <h1>Update Task Page</h1>
+    <div class = "container">
+    <form action="/update/<%= result._id %>" method = "post">
+        <input type = "text" value = "<%= result.title %>" name ="title" placeholder = "Enter Task Title">
+        <br>
+        <br>
+        <textarea name ="description" placeholder="Enter Task Description"><%= result.description %></textarea>
+        <br>
+        <br>
+        <button type = "submit">Update Task</button>
+    </form>
+    </div>  
+</body>
+</html>

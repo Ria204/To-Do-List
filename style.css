@@ -1,0 +1,253 @@
+/* style.css */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7fb;
+    color: #333;
+
+}
+
+/* Navbar */
+nav {
+    background-color: rgb(105, 189, 105);
+    padding: 30px 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+nav ul {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #dbeafe9d;
+}
+
+/* Heading */
+h1 {
+    margin-top: 30px;
+    text-align: center;
+    font-size: 40px;
+    color: black;
+    margin-bottom: 17px;
+}
+
+/* ===== ADD TASK PAGE STYLING ===== */
+
+/* ===== FORM CONTAINER ===== */
+
+.container {
+    max-width: 700px;
+    margin: auto;
+    background-color: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== INPUT FIELD ===== */
+
+input,
+textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* Focus Effect */
+
+input:focus,
+textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 5px rgba(37, 99, 235, 0.3);
+}
+
+/* Textarea */
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* ===== BUTTON ===== */
+
+button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background-color: #2563eb;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+/* ===== TASK CONTAINER ===== */
+
+/* Title */
+.title{
+    background: transparent;
+    padding: 0;
+    margin: 0;
+    border: none;
+    box-shadow: none;
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Description */
+.description{
+    background: transparent;
+    padding: 10px 0 0 0;
+    margin-bottom: 18px;
+    border: none;
+    box-shadow: none;
+    font-size: 16px;
+    color: #666;
+    line-height: 1.5;
+}
+
+/* Hover effect */
+.title:hover,
+.title:hover + .description {
+    transform: translateY(-3px);
+    transition: 0.3s ease;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+}
+
+/* ===== TASK LIST ===== */
+
+.task-list{
+    list-style: none;
+    padding: 0;
+}
+
+/* Main Card */
+.task{
+    width: 488px;
+    margin: 18px auto;
+    background: white;
+    border-left: 5px solid #61b15a;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+
+    /* Transition */
+    transition: all 0.3s ease;
+}
+
+.task:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+/* Buttons */
+.delete-button{
+    display: inline-block;
+    padding: 10px 18px;
+    background: tomato;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.delete-button:hover{
+    background: #e63939;
+}
+
+.update-button{
+    display: inline-block;
+    padding: 10px 18px;
+    background: #7ed957;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 15px;
+    margin-left: 10px;
+}
+
+.update-button:hover{
+    background: #65c744;
+}
+
+/* Delete Selected Button */
+
+.delete-selected-button{
+    width: fit-content;
+    padding: 12px 22px;
+    margin: 20px 524px;
+    display: block;
+
+    background: tomato;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(255, 77, 77, 0.2);
+}
+
+.delete-selected-button:hover{
+    background: #e63939;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(255, 77, 77, 0.3);
+}
+
+
+/* Checkbox Styling */
+
+.checkbox{
+    width: 18px;
+    height: 18px;
+
+    cursor: pointer;
+
+    accent-color: #2563eb;
+
+    margin-right: 12px;
+
+    transform: translateY(3px);
+
+    transition: all 0.2s ease;
+}
+
+.checkbox:hover{
+    transform: scale(1.15);
+}
